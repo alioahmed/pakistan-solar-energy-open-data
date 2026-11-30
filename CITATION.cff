@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Pakistan solar and energy open data (Wattey Energy, August 2026)"
+type: dataset
+authors:
+  - family-names: Ahmed
+    given-names: Ali
+    orcid: "https://orcid.org/0009-0007-4265-3295"
+    website: "https://alioahmed.com"
+date-released: 2026-08-25
+license: CC-BY-4.0
+url: "https://alioahmed.com/data"
+repository-code: "https://github.com/alioahmed/pakistan-solar-energy-open-data"
+keywords: [solar, photovoltaic, energy monitoring, Pakistan, open data]

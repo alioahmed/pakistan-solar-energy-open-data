@@ -1,0 +1,23 @@
+{
+  "name": "pakistan-solar-energy-open-data",
+  "title": "Pakistan solar and energy open data (Wattey Energy, August 2026)",
+  "description": "Measured, portfolio-level and anonymised figures from Wattey Solar Performance Cloud and WattEY, read on 25 August 2026.",
+  "homepage": "https://alioahmed.com/data",
+  "licenses": [{"name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/", "title": "Creative Commons Attribution 4.0"}],
+  "contributors": [{"title": "Ali Ahmed", "path": "https://alioahmed.com", "role": "author"}],
+  "keywords": ["solar", "photovoltaic", "PV string monitoring", "energy monitoring", "Pakistan", "open data", "IEC 62446-1"],
+  "resources": [
+    {"name": "spc-performance-observations", "path": "data/spc-performance-observations-2026-08.csv", "format": "csv", "mediatype": "text/csv",
+     "description": "Wattey Solar Performance Cloud: string-level solar health. Scale read 25 Aug 2026; scores from the settled day 24 Aug 2026.",
+     "schema": {"fields": [
+       {"name": "category", "type": "string"}, {"name": "metric", "type": "string"},
+       {"name": "value", "type": "string", "description": "Numeric where measured; 'not available' where not computable"},
+       {"name": "unit", "type": "string"}, {"name": "notes", "type": "string"}]}},
+    {"name": "wattey-production-observations", "path": "data/wattey-production-observations-2026-08.csv", "format": "csv", "mediatype": "text/csv",
+     "description": "WattEY industrial energy monitoring: portfolio patterns across 43 meters and 19 organisations. Read 25 Aug 2026 (pinned cutoff); energy is net of solar export.",
+     "schema": {"fields": [
+       {"name": "category", "type": "string"}, {"name": "metric", "type": "string"},
+       {"name": "value", "type": "string", "description": "Numeric where measured; 'not available' where not computable"},
+       {"name": "unit", "type": "string"}, {"name": "notes", "type": "string"}]}}
+  ]
+}
